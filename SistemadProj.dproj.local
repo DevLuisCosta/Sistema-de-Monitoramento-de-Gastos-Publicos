@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/02/25 16:50:31.000.328,=C:\Users\Henrique\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/02/28 02:23:52.000.850,=C:\Users\Henrique\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/02/28 02:24:43.000.628,C:\Users\Henrique\Desktop\Delphi Estudos\Sistema de Monitoramento de Deputados\uPrincipal.pas=C:\Users\Henrique\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/02/28 02:24:43.000.628,C:\Users\Henrique\Desktop\Delphi Estudos\Sistema de Monitoramento de Deputados\uPrincipal.dfm=C:\Users\Henrique\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2026/02/28 02:24:55.000.636,C:\Users\Henrique\Desktop\Delphi Estudos\Sistema de Monitoramento de Deputados\SistemadProj.dproj=C:\Users\Henrique\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
